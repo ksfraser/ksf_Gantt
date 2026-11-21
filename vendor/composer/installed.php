@@ -3,7 +3,7 @@
         'name' => 'ksfraser/ksf-gantt',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '6c9ae2f4cbc519efd988476b6c809e9a31ed07c2',
+        'reference' => '2bb9b78abe0597320342756ed9907bd35e78ff77',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'ksfraser/ksf-gantt' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '6c9ae2f4cbc519efd988476b6c809e9a31ed07c2',
+            'reference' => '2bb9b78abe0597320342756ed9907bd35e78ff77',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
